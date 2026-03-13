@@ -1,0 +1,49 @@
+# Скопируйте этот файл в .env и заполните значениями
+
+# Telegram Bot Configuration (ОБЯЗАТЕЛЬНО)
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
+
+# Yandex Cloud Configuration (опционально, для улучшенной обработки)
+YANDEX_CLOUD_ID=your_yandex_cloud_id
+YANDEX_FOLDER_ID=your_yandex_folder_id
+
+# Yandex OAuth/IAM Token Configuration
+# Вариант 1: IAM токен напрямую (рекомендуется, если API ключ не работает)
+# Получите через: yc iam create-token --service-account-id <ID>
+# YANDEX_OAUTH_TOKEN=t1.ваш_iam_токен_здесь
+
+# Вариант 2: OAuth токен (будет автоматически конвертирован в IAM)
+# YANDEX_OAUTH_TOKEN=your_yandex_oauth_token
+
+# Yandex GPT — ответы на ТЕКСТОВЫЕ вопросы (обязателен ключ с доступом к Yandex GPT / Foundation Models)
+YANDEX_GPT_API_KEY=your_yandex_gpt_api_key
+
+# AITUNNEL — голосовые сообщения: транскрипция (Whisper whisper-1) и ответы (Chat)
+# Регистрация: https://aitunnel.ru → Ключи → sk-aitunnel-xxx
+AITUNNEL_API_KEY=sk-aitunnel-your_key_here
+# AITUNNEL_BASE_URL=https://api.aitunnel.ru/v1/
+# Модель транскрипции (по умолчанию whisper-1)
+# AITUNNEL_WHISPER_MODEL=whisper-1
+# Модель для ответов на голос (по умолчанию gpt-4o-mini)
+# AITUNNEL_CHAT_MODEL=gpt-4o-mini
+
+# PostgreSQL Database Configuration (опционально, но рекомендуется)
+# Вариант 1: Использовать отдельные параметры
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=bitrix24_bot
+DB_USER=postgres
+DB_PASSWORD=ваш_пароль_postgres
+
+# Вариант 2: Использовать полный URL (приоритет над отдельными параметрами)
+# DATABASE_URL=postgresql://postgres:ваш_пароль@localhost:5432/bitrix24_bot
+# Чтобы запустить бота БЕЗ БД (если PostgreSQL не установлен/не запущен): задайте пустое значение:
+# DATABASE_URL=
+
+# Bitrix24 API Documentation URL (опционально, по умолчанию используется стандартный URL)
+BITRIX24_API_DOCS_URL=https://apidocs.bitrix24.ru/
+
+# Ссылка на страницу Telegraph с примерами вопросов (опционально).
+# Если задана, кнопка «Примеры вопросов» откроет эту страницу. Иначе примеры выводятся в чат.
+# Создайте статью на https://telegra.ph и вставьте сюда URL.
+# TELEGRAPH_HELP_URL=https://telegra.ph/Ваша-страница-123
