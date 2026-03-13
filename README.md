@@ -184,5 +184,6 @@ logging.basicConfig(level=logging.DEBUG)  # Для детального логи
 - [Документация python-telegram-bot](https://python-telegram-bot.org/)
 - [Yandex Cloud](https://cloud.yandex.ru/)
 - [Yandex GPT](https://yandex.cloud/ru/docs/yandexgpt/)
-#   t e l e g r a m - b o t  
+#   t e l e g r a m - b o t 
+ 
  
